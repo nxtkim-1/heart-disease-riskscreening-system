@@ -40,9 +40,3 @@ The UCI four-hospital file (920 patients) is cleaned once, in one place (src/dat
 
 - Choice: Meta assistant calls require registered synthetic profiles (src/synthetic_profiles.py); a real patient question cannot be sent. All calls go through a metered spend ledger (src/meta_ledger.py) with a per-process run cap shared across requests, and tests run against recorded replay fixtures (fixtures/recorded/) instead of the live API.
 - Not yet measured: live-call behaviour is fixture-covered; the fixture set, not a live budget event, is the current evidence.
-
-## Interview questions this doc should let the owner answer
-
-- XGBoost missed one fewer test patient. Why is it not the shipped model?
-- What exactly happens on boot if the model file was modified by one byte?
-- Which fields of a typed-in patient row could reach a log line, and what stops them?
